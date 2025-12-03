@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import HeroCanvas from "./canvas/HeroCanvas";
 
 const ChainScroller = () => {
   return (
@@ -35,9 +34,6 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="absolute inset-0 w-full h-full">
-         <HeroCanvas />
-      </div>
 
       <div className='absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center z-20'>
         <a href='#about'>
